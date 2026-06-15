@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1c2b4a"/>
+      <stop offset="100%" stop-color="#060d1a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a227" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c9a227" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="gg" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer glow -->
+  <circle cx="60" cy="60" r="59" fill="url(#glow)"/>
+
+  <!-- Main dark circle -->
+  <circle cx="60" cy="60" r="56" fill="url(#bg)"/>
+
+  <!-- Outer gold ring -->
+  <circle cx="60" cy="60" r="56" fill="none" stroke="#c9a227" stroke-width="1.8"/>
+  <!-- Inner dashed ring -->
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#f0c842" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.5"/>
+
+  <!-- Large gold V letter -->
+  <text x="60" y="62" font-family="Montserrat, Georgia, serif" font-weight="900" font-size="46" fill="#c9a227" text-anchor="middle" filter="url(#gg)">V</text>
+
+  <!-- Candlestick bars -->
+  <!-- Red candle -->
+  <line x1="30" y1="67" x2="30" y2="71" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="26.5" y="71" width="7" height="10" fill="#ef4444" rx="1"/>
+  <line x1="30" y1="81" x2="30" y2="85" stroke="#ef4444" stroke-width="1.5"/>
+
+  <!-- Green candle -->
+  <line x1="43" y1="63" x2="43" y2="67" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="39.5" y="67" width="7" height="13" fill="#22c55e" rx="1"/>
+  <line x1="43" y1="80" x2="43" y2="84" stroke="#22c55e" stroke-width="1.5"/>
+
+  <!-- Green candle (tall) -->
+  <line x1="56" y1="58" x2="56" y2="63" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="52.5" y="63" width="7" height="16" fill="#22c55e" rx="1"/>
+  <line x1="56" y1="79" x2="56" y2="84" stroke="#22c55e" stroke-width="1.5"/>
+
+  <!-- Gold candle (upward) -->
+  <line x1="69" y1="54" x2="69" y2="59" stroke="#c9a227" stroke-width="1.5"/>
+  <rect x="65.5" y="59" width="7" height="18" fill="#c9a227" rx="1"/>
+  <line x1="69" y1="77" x2="69" y2="82" stroke="#c9a227" stroke-width="1.5"/>
+
+  <!-- Green candle (highest) -->
+  <line x1="82" y1="50" x2="82" y2="55" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="78.5" y="55" width="7" height="21" fill="#22c55e" rx="1"/>
+  <line x1="82" y1="76" x2="82" y2="81" stroke="#22c55e" stroke-width="1.5"/>
+
+  <!-- Upward trend line -->
+  <polyline points="30,72 43,68 56,65 69,60 82,53" fill="none" stroke="#f0c842" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- VSME label -->
+  <text x="60" y="103" font-family="Montserrat, Arial, sans-serif" font-weight="900" font-size="9.5" fill="#c9a227" text-anchor="middle" letter-spacing="3.5">VSME</text>
+  <!-- SINCE 2009 -->
+  <text x="60" y="114" font-family="Arial, sans-serif" font-size="5.5" fill="rgba(201,162,39,0.55)" text-anchor="middle" letter-spacing="2">SINCE 2009</text>
+</svg>

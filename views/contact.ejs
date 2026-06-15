@@ -1,0 +1,157 @@
+<%- include('partials/header') %>
+
+<section class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="/">Home</a> <i class="fas fa-chevron-right"></i> Contact</div>
+    <h1>Contact &amp; <span class="grad-text">Admission</span></h1>
+    <p>Ask a question, book a free counseling session, or enroll directly. We are here to guide your trading journey.</p>
+  </div>
+</section>
+
+<!-- CONTACT LAYOUT -->
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Info Panel -->
+      <div class="contact-info-panel">
+        <div class="contact-info-card reveal stagger-1">
+          <div class="ci-icon loc"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="ci-detail">
+            <h4>Our Location</h4>
+            <p>Opposite New Bus Stand, Sector 5,<br />Kurukshetra, Haryana — 136118</p>
+          </div>
+        </div>
+        <div class="contact-info-card reveal stagger-2">
+          <div class="ci-icon ph"><i class="fas fa-phone-alt"></i></div>
+          <div class="ci-detail">
+            <h4>Phone / WhatsApp</h4>
+            <a href="tel:+918726364329">+91 87263 64329</a>
+            <small>Monday to Saturday &nbsp;|&nbsp; 8:00 AM – 8:00 PM</small>
+          </div>
+        </div>
+        <div class="contact-info-card reveal stagger-3">
+          <div class="ci-icon wa"><i class="fab fa-whatsapp"></i></div>
+          <div class="ci-detail">
+            <h4>WhatsApp</h4>
+            <a href="/api/whatsapp" target="_blank">Start a conversation</a>
+            <small>Fastest response channel — typically within minutes</small>
+          </div>
+        </div>
+        <div class="contact-info-card reveal stagger-4">
+          <div class="ci-icon yt"><i class="fab fa-youtube"></i></div>
+          <div class="ci-detail">
+            <h4>YouTube Channel</h4>
+            <a href="https://www.youtube.com/@VedStockMarketExpert" target="_blank">@VedStockMarketExpert</a>
+            <small>Daily live market analysis — free to watch</small>
+          </div>
+        </div>
+
+        <div class="quick-cta-stack reveal">
+          <a href="/api/whatsapp" target="_blank" class="btn btn-green full-width">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+          <a href="tel:+918726364329" class="btn btn-navy full-width mt-8">
+            <i class="fas fa-phone-alt"></i> Call Now
+          </a>
+          <a href="https://maps.google.com/?q=Kurukshetra+Bus+Stand+Sector+5+Haryana" target="_blank" class="btn btn-outline-navy full-width mt-8">
+            <i class="fas fa-map-marked-alt"></i> Open in Google Maps
+          </a>
+          <a href="https://www.youtube.com/@VedStockMarketExpert" target="_blank" class="btn btn-red full-width mt-8">
+            <i class="fab fa-youtube"></i> YouTube Channel
+          </a>
+        </div>
+      </div>
+
+      <!-- Form Panel -->
+      <div class="contact-form-panel reveal-right">
+        <h3>Send Your Inquiry</h3>
+        <p>Fill out this form and we will get back to you within 24 hours.</p>
+        <form id="contactForm" class="light-form">
+          <div class="form-field">
+            <label>Full Name *</label>
+            <input type="text" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-field">
+            <label>Phone / WhatsApp *</label>
+            <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+          <div class="form-field">
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Your email (optional)" />
+          </div>
+          <div class="form-field">
+            <label>Subject</label>
+            <select name="subject">
+              <option value="Course Inquiry">Course Inquiry</option>
+              <option value="Free Counseling">Free Counseling Request</option>
+              <option value="Live Class Access">Live Class Access</option>
+              <option value="General Query">General Query</option>
+              <option value="Social Work Participation">Social Work Participation</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>Message *</label>
+            <textarea name="message" rows="4" placeholder="Write your question or message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold full-width btn-lg">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p id="contactMsg" class="form-msg"></p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div class="map-area">
+  <div class="map-top-bar">
+    <i class="fas fa-map-marker-alt"></i>
+    <div>
+      <h3>Find Us — Kurukshetra, Haryana</h3>
+      <p>Opposite New Bus Stand, Sector 5, Kurukshetra — 136118</p>
+    </div>
+  </div>
+  <div class="map-placeholder">
+    <div class="map-ph-inner">
+      <i class="fas fa-map-marked-alt"></i>
+      <h4>VSME Office Location</h4>
+      <p>Opposite New Bus Stand, Sector 5<br />Kurukshetra, Haryana — 136118</p>
+      <a href="https://maps.google.com/?q=Kurukshetra+New+Bus+Stand+Sector+5+Haryana" target="_blank" class="btn btn-navy">
+        <i class="fas fa-directions"></i> Get Directions on Google Maps
+      </a>
+      <small class="block mt-8" style="color:var(--gray);">Replace this section with an actual Google Maps embed iframe for live deployment</small>
+    </div>
+  </div>
+</div>
+
+<!-- CLASS MODES -->
+<section class="section dark-section">
+  <div class="container center">
+    <div class="section-eyebrow light"><i class="fas fa-graduation-cap"></i> Learning Options</div>
+    <h2 class="section-title reveal">Available <span class="grad-text">Class Modes</span></h2>
+    <div class="gold-divider"></div>
+    <div class="class-modes-grid">
+      <div class="class-mode-card reveal stagger-1">
+        <i class="fas fa-chalkboard-teacher"></i>
+        <h4>Offline Classroom</h4>
+        <p>Physical classes at our Kurukshetra centre with direct interaction and live teaching from Ved Sir.</p>
+      </div>
+      <div class="class-mode-card reveal stagger-2">
+        <i class="fas fa-laptop"></i>
+        <h4>Online Live Classes</h4>
+        <p>Live streaming via YouTube and WhatsApp group — accessible from anywhere across India.</p>
+      </div>
+      <div class="class-mode-card reveal stagger-3">
+        <i class="fas fa-video"></i>
+        <h4>Recorded Sessions</h4>
+        <p>Premium students receive full recording access — revise any session at your own pace, anytime.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

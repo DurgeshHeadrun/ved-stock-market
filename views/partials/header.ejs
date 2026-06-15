@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <meta name="description" content="Ved Stock Market Expert — India's premier market reading academy. No Signals, Only System. NISM Certified, Ex-Army Discipline. Since 2009. Kurukshetra, Haryana." />
+  <meta name="keywords" content="stock market course, trading education, options training, price action, risk management, NISM certified, Kurukshetra, Haryana, F&O training" />
+  <meta property="og:title" content="<%= title %>" />
+  <meta property="og:description" content="No Signals. Only System. Learn disciplined market reading with Ex-Army precision." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a1628" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
+</head>
+<body>
+
+<!-- Page Loader -->
+<div id="page-loader">
+  <div class="loader-logo"><img src="/images/logo.svg" alt="VSME" /></div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- Ticker -->
+<div class="ticker-bar">
+  <div class="ticker-inner">
+    <span class="ticker-label"><i class="fas fa-chart-line"></i> &nbsp;LIVE</span>
+    <div class="ticker-track">
+      <div class="ticker-content">
+        <span class="bull"><i class="fas fa-caret-up"></i> NIFTY 50 &nbsp;<strong id="nifty-val">24,850.65</strong></span>
+        <span class="bear"><i class="fas fa-caret-down"></i> BANK NIFTY &nbsp;<strong id="banknifty-val">53,210.30</strong></span>
+        <span class="bull"><i class="fas fa-caret-up"></i> SENSEX &nbsp;<strong id="sensex-val">81,520.40</strong></span>
+        <span class="neutral">VIX &nbsp;<strong id="vix-val">13.20</strong></span>
+        <span id="market-status-ticker" class="neutral">⬤ Loading...</span>
+        <span class="neutral">🕐 Daily Live Class: 8:40 AM IST</span>
+        <span class="neutral">📍 Kurukshetra, Haryana &nbsp;|&nbsp; Online & Offline</span>
+        <!-- duplicate for seamless loop -->
+        <span class="bull" id="nifty-span2"><i class="fas fa-caret-up" id="nifty-icon2"></i> NIFTY 50 &nbsp;<strong id="nifty-val2">24,850.65</strong></span>
+        <span class="bear" id="bnk-span2"><i class="fas fa-caret-down" id="bnk-icon2"></i> BANK NIFTY &nbsp;<strong id="banknifty-val2">53,210.30</strong></span>
+        <span class="bull" id="sensex-span2"><i class="fas fa-caret-up" id="sensex-icon2"></i> SENSEX &nbsp;<strong id="sensex-val2">81,520.40</strong></span>
+        <span class="neutral">VIX &nbsp;<strong id="vix-val2">13.20</strong></span>
+        <span class="neutral">🕐 Daily Live Class: 8:40 AM IST</span>
+        <span class="neutral">📍 Kurukshetra, Haryana &nbsp;|&nbsp; Online & Offline</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="/" class="nav-logo">
+      <div class="logo-mark"><img src="/images/logo.svg" alt="VSME" /></div>
+      <div class="logo-text-wrap">
+        <span class="logo-name">VSME</span>
+        <span class="logo-tagline">Ved Stock Market Expert</span>
+      </div>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="/"            class="nav-link">Home</a></li>
+      <li><a href="/about"       class="nav-link">About</a></li>
+      <li><a href="/system"      class="nav-link">VSME System</a></li>
+      <li><a href="/courses"     class="nav-link">Courses</a></li>
+      <li><a href="/live-class"  class="nav-link">Live Class</a></li>
+      <li><a href="/results"     class="nav-link">Results</a></li>
+      <li><a href="/social-work" class="nav-link">Social Work</a></li>
+      <li><a href="/contact"     class="nav-link nav-cta"><i class="fas fa-graduation-cap"></i> Join Now</a></li>
+    </ul>
+  </div>
+</nav>
